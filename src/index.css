@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  
+  --color-bg: #000000;
+  --color-accent: #00FF7F;
+  --color-surface: #121212;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #888888;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-primary font-sans;
+  }
+}
+
+@keyframes scan {
+  0%, 100% { top: 20%; }
+  50% { top: 80%; }
+}
+
+.animate-scan {
+  animation: scan 3s ease-in-out infinite;
+}

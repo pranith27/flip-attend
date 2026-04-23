@@ -1,0 +1,9 @@
+{
+  "name": "Flip attend",
+  "description": "A high-performance face recognition attendance system for employees and admins.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
